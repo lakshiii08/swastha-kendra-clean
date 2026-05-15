@@ -38,8 +38,8 @@ export default function PatientHistoryPage() {
     try {
 
       const res = await fetch(
-        "http://localhost:5000/api/patient-history"
-      );
+  `${process.env.NEXT_PUBLIC_API_URL}/api/patient-history`
+);
 
       const data = await res.json();
 
@@ -73,7 +73,7 @@ export default function PatientHistoryPage() {
     try {
 
       const res = await fetch(
-        "http://localhost:5000/api/patient-history",
+  `${process.env.NEXT_PUBLIC_API_URL}/api/patient-history`,
         {
           method: "POST",
 
@@ -129,7 +129,7 @@ export default function PatientHistoryPage() {
     try {
 
       const res = await fetch(
-        `http://localhost:5000/api/patient-history/${id}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/patient-history/${id}`,
         {
           method: "DELETE",
         }

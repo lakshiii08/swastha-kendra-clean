@@ -36,7 +36,7 @@ export default function AdminPage() {
     try {
 
       const res = await fetch(
-        "http://localhost:5000/api/doctors"
+        `${process.env.NEXT_PUBLIC_API_URL}/api/doctors`
       );
 
       const data = await res.json();
@@ -66,8 +66,8 @@ export default function AdminPage() {
     try {
 
       const url = editingId
-        ? `http://localhost:5000/api/doctors/${editingId}`
-        : "http://localhost:5000/api/doctors";
+        ? `${process.env.NEXT_PUBLIC_API_URL}/api/doctors/${editingId}`
+        : `${process.env.NEXT_PUBLIC_API_URL}/api/doctors`;
 
       const method =
         editingId ? "PUT" : "POST";
@@ -131,7 +131,7 @@ export default function AdminPage() {
     try {
 
       const res = await fetch(
-        `http://localhost:5000/api/doctors/${id}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/api/doctors/${id}`,
         {
           method: "DELETE",
         }

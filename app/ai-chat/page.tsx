@@ -16,7 +16,7 @@ export default function AIChatPage() {
   const sendMessage = async () => {
 
     const res = await fetch(
-      "http://localhost:5000/api/ai/chat",
+      `${process.env.NEXT_PUBLIC_API_URL}/api/ai/chat`,
       {
         method: "POST",
 
@@ -44,7 +44,7 @@ export default function AIChatPage() {
   const fetchHistory = async () => {
 
     const res = await fetch(
-      "http://localhost:5000/api/ai/history",
+      `${process.env.NEXT_PUBLIC_API_URL}/api/ai/history`,
       {
         headers: {
           Authorization:
