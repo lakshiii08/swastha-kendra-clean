@@ -14,6 +14,7 @@
 
 
 
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -57,4 +58,91 @@ textarea {
 
 button {
   transition: all 0.2s ease;
+}
+/* LOGIN PAGE GLOBAL IMPROVEMENTS */
+
+body {
+  background:
+    linear-gradient(
+      135deg,
+      #f8fafc 0%,
+      #eff6ff 50%,
+      #ecfeff 100%
+    );
+
+  color: #0f172a;
+}
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #0f172a;
+}
+
+/* INPUTS */
+
+input,
+textarea {
+  background: white !important;
+
+  color: #0f172a !important;
+
+  border: 1px solid #cbd5e1 !important;
+
+  border-radius: 16px;
+
+  padding: 14px 16px;
+
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #14b8a6 !important;
+
+  box-shadow:
+    0 0 0 4px rgba(20, 184, 166, 0.12);
+}
+
+/* BUTTONS */
+
+button {
+  font-weight: 600;
+
+  transition:
+    all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+/* DARK TEXT FIXES */
+
+.text-black {
+  color: #0f172a !important;
+}
+
+.text-slate-500 {
+  color: #475569 !important;
+}
+
+.text-slate-600 {
+  color: #334155 !important;
+}
+
+/* CARD FEEL */
+
+.bg-gray-900 {
+  background: white !important;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.08);
 }
