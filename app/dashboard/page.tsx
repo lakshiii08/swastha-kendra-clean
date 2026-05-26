@@ -52,7 +52,13 @@ export default function DashboardPage() {
         const data =
           await res.json();
 
-        setDoctors(data);
+        console.log(data);
+
+setDoctors(
+  Array.isArray(data)
+    ? data
+    : data.doctors || []
+);
 
       } catch (error) {
 
@@ -538,10 +544,11 @@ export default function DashboardPage() {
               "
             >
 
-              {doctors.map((doctor) => (
+              {Array.isArray(doctors) &&
+  doctors.map((doctor) => (
 
                 <div
-                  key={doctor._id}
+                  key={doctor.id}
                   className="
                     bg-white
                     rounded-3xl
@@ -647,7 +654,7 @@ export default function DashboardPage() {
                     </div>
 
                     <Link
-                      href={`/doctor/${doctor._id}`}
+                      href={`/doctor/${doctor.id}`}
                     >
 
                       <button

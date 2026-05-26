@@ -162,7 +162,7 @@ export default function AdminPage() {
   ) => {
 
     setEditingId(
-      doctor._id
+      doctor.id
     );
 
     setForm({
@@ -387,7 +387,7 @@ export default function AdminPage() {
               {doctors.map((doctor) => (
 
                 <div
-                  key={doctor._id}
+                  key={doctor.id}
                   className="flex justify-between items-center border-b pb-6 flex-wrap gap-4"
                 >
 
@@ -431,7 +431,7 @@ export default function AdminPage() {
                     <button
                       onClick={() =>
                         deleteDoctor(
-                          doctor._id
+                          doctor.id
                         )
                       }
                       className="px-5 py-3 bg-red-500 text-white rounded-2xl flex items-center gap-2"
